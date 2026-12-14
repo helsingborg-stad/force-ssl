@@ -3,7 +3,7 @@
  * Plugin Name: Force SSL
  * Plugin URI: -
  * Description: Force users to use ssl
- * Version: 3.0.3
+ * Version: 3.0.4
  * Author: Sebastian Thulin
  * Author URI: -
  * Text domain: force-ssl
